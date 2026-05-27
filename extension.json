@@ -1,0 +1,18 @@
+{
+  "name": "CategoryPagesPipe",
+  "version": "1.0.0",
+  "author": [
+    "A.J"
+  ],
+  "type": "parserhook",
+  "AutoloadNamespaces": {
+    "MediaWiki\\Extension\\CategoryPagesPipe\\": "src/"
+  },
+  "Hooks": {
+    "ParserFirstCallInit": "MediaWiki\\Extension\\CategoryPagesPipe\\Hooks::onParserFirstCallInit"
+  },
+  "ExtensionMessagesFiles": {
+    "CategoryPagesPipeMagic": "CategoryPagesPipe.i18n.magic.php"
+  },
+  "manifest_version": 2
+}
